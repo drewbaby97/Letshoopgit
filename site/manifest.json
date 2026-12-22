@@ -1,0 +1,11 @@
+{
+    "game_version":  "0.9.1",
+    "game_url":  "game/LetsHoop-0.9.1.zip",
+    "game_sha256":  "29124D6E4359EBB577C5D63D93EF260C0B09B391FB818BB9FD9837A0B475CFF0",
+    "game_size":  66104867,
+    "launcher_version":  "1.0.0",
+    "launcher_url":  "LetsHoop-Launcher.exe",
+    "launcher_sha256":  "22A48A7CEA49F937480686184360A4ADC908583FC69FCAE25EC587EE8790F739",
+    "notes":  "Music can now play during games (title screen or pause menu). Background crowd chatter removed.",
+    "published":  "2026-12-22T04:41:30Z"
+}
